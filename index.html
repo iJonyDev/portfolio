@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonathan Quishpe | Portfolio</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+    <!-- Scripts -->
+    <script defer src="js/bootstrap.bundle.js"></script>
+    <script defer src="index.js"></script>
+</head>
+
+<body class="font-display bg-background text-body overflow-hidden">
+
+    <div class="d-flex flex-column flex-md-row min-vh-100 w-100 position-relative">
+
+        <!-- ========================================== -->
+        <!-- 1. DESKTOP SIDEBAR (>= 1200px)             -->
+        <!-- ========================================== -->
+        <aside
+            class="sidebar-desktop d-none d-xl-flex flex-column align-items-center py-4 z-3 bg-header border-end border-nav backdrop-blur flex-shrink-0">
+
+            <nav class="d-flex flex-column gap-5 flex-grow-1">
+                <a class="nav-item text-primary position-relative d-flex justify-content-center" href="#projects"
+                    title="Proyectos">
+                    <i class="bi bi-grid-1x2-fill fs-5"></i>
+                </a>
+                <a class="nav-item text-muted position-relative d-flex justify-content-center" href="#experience"
+                    title="Perfil">
+                    <i class="bi bi-person-fill fs-5"></i>
+                </a>
+
+            </nav>
+            <nav class="d-flex flex-column gap-4 mt-auto mb-4">
+                <a class="nav-item text-muted position-relative d-flex justify-content-center"
+                    href="https://www.linkedin.com/in/jonathan-quishpe-maldonado-73076b137/" target="_blank"
+                    title="LinkedIn">
+                    <i class="bi bi-linkedin fs-5"></i>
+                </a>
+                <a class="nav-item text-muted position-relative d-flex justify-content-center"
+                    href="https://github.com/JonyDevProjects" target="_blank" title="GitHub">
+                    <i class="bi bi-github fs-5"></i>
+                </a>
+                <a class="nav-item text-muted position-relative d-flex justify-content-center" href="#contact"
+                    title="Contacto">
+                    <i class="bi bi-envelope-fill fs-5"></i>
+                </a>
+            </nav>
+
+        </aside>
+
+        <!-- ========================================== -->
+        <!-- 2. TABLET SIDEBAR (768px - 1199px)         -->
+        <!-- ========================================== -->
+        <aside
+            class="sidebar-tablet d-none d-md-flex d-xl-none flex-column justify-content-between p-4 z-3 bg-header border-end border-nav backdrop-blur flex-shrink-0">
+            <div class="d-flex flex-column gap-4">
+                <!-- Profile -->
+                <div class="d-flex flex-column gap-3">
+                    <div class="position-relative" style="width: 64px; height: 64px;">
+                        <div
+                            class="position-absolute align-self-center w-100 h-100 bg-primary opacity-25 rounded-circle blur-xl">
+                        </div>
+                        <img src="docs/FotoPerfil.png" alt="Jonathan Quishpe"
+                            class="position-relative w-100 h-100 rounded-circle object-fit-cover border border-2 border-primary"
+                            style="border-color: rgba(212, 163, 115, 0.3) !important;">
+                    </div>
+                    <div>
+                        <h1 class="fs-5 fw-bold m-0">Jonathan Quishpe</h1>
+                        <p class="text-primary"
+                            style="font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; margin: 0; font-weight: 600;">
+                            Desallorrador & Estratega</p>
+                    </div>
+                </div>
+                <!-- Links -->
+                <nav class="d-flex flex-column gap-2">
+                    <a class="nav-item d-flex align-items-center gap-3 px-3 py-2 rounded-3 text-primary text-decoration-none fw-bold"
+                        style="font-size: 0.875rem;" href="#projects">
+                        <i class="bi bi-grid-1x2-fill"></i> Proyectos
+                    </a>
+                    <a class="nav-item d-flex align-items-center gap-3 px-3 py-2 rounded-3 text-muted text-decoration-none fw-medium"
+                        style="font-size: 0.875rem;" href="#experience">
+                        <i class="bi bi-person-fill"></i> Perfil
+                    </a>
+
+                </nav>
+                <hr class="border-secondary opacity-10 my-2">
+                <div class="d-flex flex-column gap-2">
+                    <span class="text-muted fw-bold text-uppercase tracking-widest px-3 mb-1"
+                        style="font-size: 0.65rem;"></span>
+                    <div class="d-flex gap-3 px-3 mt-2">
+                        <a href="https://www.linkedin.com/in/jonathan-quishpe-maldonado-73076b137/" target="_blank"
+                            class="text-muted text-decoration-none fs-5"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://github.com/JonyDevProjects" target="_blank"
+                            class="text-muted text-decoration-none fs-5"><i class="bi bi-github"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- CTA -->
+            <div class="bg-card p-3 rounded-4 border border-card mt-4">
+                <p class="text-muted mb-3" style="font-size: 0.75rem;">Disponible para llevar tu idea al siguiente
+                    nivel.
+                </p>
+                <a href="#contact"
+                    class="btn btn-primary w-100 fw-bold d-flex align-items-center justify-content-center gap-2 text-decoration-none"
+                    style="font-size: 0.875rem; padding-top: 0.625rem; padding-bottom: 0.625rem;">
+                    Contáctame <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+        </aside>
+
+        <!-- ========================================== -->
+        <!-- 3. Contendo Principal                       -->
+        <!-- ========================================== -->
+        <main class="flex-grow-1 overflow-y-auto custom-scrollbar position-relative"
+            style="height: 100vh; scroll-behavior: smooth;">
+
+            <!-- Resolución < 768px) -->
+            <header
+                class="d-flex d-md-none align-items-center justify-content-between p-3 sticky-top bg-header backdrop-blur z-3 border-bottom border-nav">
+                <!-- Espaciador invisible para mantener el título centrado -->
+                <div style="width: 40px; height: 40px;"></div>
+                <h2 class="text-body flex-grow-1 text-center m-0 fs-5 fw-bold">Jonathan Quishpe</h2>
+                <div class="d-flex align-items-center justify-content-end">
+                    <button
+                        class="theme-toggle-btn btn btn-link text-body p-0 d-flex align-items-center justify-content-center text-decoration-none"
+                        style="width: 40px; height: 40px;">
+                        <i class="bi bi-sun fs-4 theme-icon"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Desktop/Tablet Top Header (>= 768px) -->
+            <header
+                class="d-none d-md-flex align-items-center justify-content-between px-4 px-xl-5 py-4 border-bottom border-nav sticky-top bg-header backdrop-blur z-2">
+                <div class="d-flex align-items-center gap-3">
+                    <h2 class="fs-4 fw-bold m-0 d-xl-block d-none">Portfolio</h2>
+                    <h2 class="fs-4 fw-bold m-0 d-md-block d-xl-none">Jonathan Quishpe</h2>
+                    <span class="d-none d-xl-block bg-primary opacity-50" style="width: 2rem; height: 1px;"></span>
+                    <span class="d-none d-xl-block text-muted text-uppercase tracking-widest fw-medium"
+                        style="font-size: 0.8rem;">Soluciones Tecnológicas y de Negocio</span>
+                </div>
+                <div class="d-flex align-items-center gap-4">
+                    <button
+                        class="theme-toggle-btn btn btn-link text-body p-0 d-flex align-items-center justify-content-center text-decoration-none"
+                        style="width: 40px; height: 40px;">
+                        <i class="bi bi-sun fs-5 theme-icon"></i>
+                    </button>
+
+                    <a href="#contact"
+                        class="d-none d-xl-flex align-items-center justify-content-center btn btn-primary rounded-pill fw-bold px-4 tracking-widest text-dark text-decoration-none"
+                        style="font-size: 0.8rem; text-transform: uppercase;">Contáctame</a>
+                </div>
+            </header>
+
+            <div class="pb-5 mb-5 mb-md-0 d-flex flex-column gap-4 gap-md-5">
+
+                <!-- Hero Section (Mobile/Tablet) -->
+                <section id="hero"
+                    class="p-4 p-xl-5 d-flex flex-column flex-xl-row align-items-center justify-content-xl-between gap-4 mt-md-3">
+                    <div
+                        class="d-flex flex-column align-items-center align-items-xl-start gap-4 flex-xl-grow-1 w-100 text-center text-xl-start">
+                        <!-- Mortrar solo en movil -->
+                        <div class="position-relative d-md-none">
+                            <div
+                                class="position-absolute start-0 top-0 w-100 h-100 rounded-circle bg-primary opacity-25 blur-xl shadow-glow">
+                            </div>
+                            <div class="position-relative rounded-circle border border-2 border-primary shadow-lg bg-image-cover aspect-square"
+                                style="border-color: rgba(212, 163, 115, 0.2) !important; width: 144px; height: 144px; background-image: url('docs/FotoPerfil.png');">
+                            </div>
+                        </div>
+
+                        <div class="d-flex flex-column gap-2 mt-3 mt-xl-0">
+                            <!-- Desktop Hero Title & Story -->
+                            <h1 class="d-none d-xl-block fw-black lh-1 tracking-tighter mb-1"
+                                style="font-size: 3.5rem; max-width: 700px;">
+                                <span class="d-block text-primary fst-italic">Visión Técnica</span>
+                                <span class="d-block">Acción Comercial</span>
+                            </h1>
+                            <p class="d-none d-xl-block text-muted fs-5 mb-4"
+                                style="max-width: 600px; line-height: 1.8;">
+                                Soy <strong>Jonathan Quishpe</strong>. Mi trayectoria se define por la integración de
+                                estrategia, resultado de experiencia como <strong>Coordinador Comercial</strong>, con el
+                                pragmatismo de
+                                un <strong>Técnico TI</strong> y la estructura lógica de un <strong>Arquitecto /
+                                    Desarrollador de Software</strong>. Traduzco complejas necesidades de negocio en
+                                código escalable y soluciones de infraestructura sólidas.
+                            </p>
+
+                            <!-- CTA Desktop -->
+                            <div class="d-none d-xl-block">
+                                <a href="#contact"
+                                    class="btn btn-primary fw-bold text-dark rounded-3 py-3 px-5 shadow hover-scale transition-transform d-inline-flex align-items-center gap-2">
+                                    Hablemos de tu proyecto <i class="bi bi-envelope-fill fw-bold"></i>
+                                </a>
+                            </div>
+
+                            <!-- Mobile/Tablet Hero Title -->
+                            <h1 class="d-xl-none fs-2 fw-bold text-body m-0">Jonathan Quishpe</h1>
+                            <p class="d-xl-none text-primary fs-6 fw-medium m-0">Desarrollador, Comercial & Técnico TI
+                            </p>
+                            <p
+                                class="d-xl-none text-muted small m-0 flex-row d-flex align-items-center justify-content-center justify-content-xl-start gap-1">
+                                <i class="bi bi-geo-alt-fill fs-6"></i> Sevilla, España
+                            </p>
+                        </div>
+
+                        <!-- CTA Mobile/Tablet -->
+                        <a href="#contact"
+                            class="d-xl-none btn btn-primary fw-bold text-dark w-100 rounded-3 py-2 shadow transition-transform px-4 mt-2 text-decoration-none d-flex align-items-center justify-content-center"
+                            style="max-width: 320px; height: 48px;">
+                            Contáctame
+                        </a>
+                    </div>
+
+                    <!-- Imagen decorativa solo en Desktop -->
+                    <div class="d-none d-xl-block w-100 bg-primary bg-opacity-10 rounded-4 overflow-hidden position-relative group"
+                        style="max-width: 380px;">
+                        <div class="bg-image-cover w-100 h-100 position-absolute"
+                            style="background-image: url('docs/FotoPerfil.png'); transition: transform 0.7s;">
+                        </div>
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'></svg>"
+                            class="w-100 opacity-0">
+                    </div>
+                </section>
+
+                <!-- Stats (Oculto en Desktop) -->
+                <section class="d-flex d-xl-none flex-nowrap overflow-x-auto no-scrollbar gap-3 px-4">
+                    <div class="d-flex flex-column flex-fill rounded-3 p-4 bg-card border border-card stats-card"
+                        style="min-width: 110px;">
+                        <p class="text-muted small text-uppercase fw-medium mb-2 tracking-wider"
+                            style="font-size: 0.75rem;">Proyectos</p>
+                        <p class="text-body fs-3 fw-bold m-0 lh-1">120+</p>
+                    </div>
+                    <div class="d-flex flex-column flex-fill rounded-3 p-4 bg-card border border-card stats-card"
+                        style="min-width: 110px;">
+                        <p class="text-muted small text-uppercase fw-medium mb-2 tracking-wider"
+                            style="font-size: 0.75rem;">Visitas</p>
+                        <p class="text-body fs-3 fw-bold m-0 lh-1">50K+</p>
+                    </div>
+                    <div class="d-flex flex-column flex-fill rounded-3 p-4 bg-card border border-card stats-card"
+                        style="min-width: 110px;">
+                        <p class="text-muted small text-uppercase fw-medium mb-2 tracking-wider"
+                            style="font-size: 0.75rem;">Experiencia</p>
+                        <p class="text-body fs-3 fw-bold m-0 lh-1">5+</p>
+                    </div>
+                </section>
+
+                <!-- Recent Stories / Selected Works Grid -->
+                <section id="projects" class="px-4 px-xl-5">
+                    <div class="d-flex align-items-baseline justify-content-between mb-4">
+                        <h2 class="text-body fs-4 fs-xl-2 fw-bold m-0 d-md-none">Ultimos Proyectos</h2>
+                        <h2 class="text-body fs-3 fs-xl-2 fw-bold m-0 d-none d-md-block">Ultimos Proyectos <span
+                                class="text-primary">.</span></h2>
+                        <div class="d-flex gap-3 align-items-center">
+                            <span class="d-none d-xl-block text-muted small fw-medium">01 — 06</span>
+                            <a class="text-primary text-decoration-none small fw-medium" href="#">Ver Todo</a>
+                        </div>
+                    </div>
+
+                    <div class="row g-4 d-flex justify-content-center">
+                        <!-- Card for Matrix Test -->
+                        <article class="col-12 col-md-6 col-xl-4 d-flex">
+                            <a href="https://paprojectsupo.github.io/matrixTest/" target="_blank"
+                                class="text-decoration-none w-100 h-100 d-flex flex-column">
+                                <div
+                                    class="card border-0 rounded-4 overflow-hidden bg-card text-body shadow-sm story-card h-100 d-flex flex-column w-100">
+                                    <div class="card-img-top bg-image-cover w-100 position-relative aspect-video"
+                                        style="background-color: #1a1a1a; background-image: url('docs/MatrixTest.png'); background-size: cover; background-position: center;">
+                                        <div
+                                            class="position-absolute bottom-0 start-0 m-3 bg-dark bg-opacity-75 rounded px-2 py-1">
+                                            <span class="text-primary fw-bold text-uppercase tracking-widest"
+                                                style="font-size: 0.65rem;">Aplicación Web</span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="card-body p-3 p-xl-4 d-flex flex-column justify-content-between flex-grow-1">
+                                        <div>
+                                            <h3 class="card-title fs-5 fw-bold m-0 mb-1">Matrix Test</h3>
+                                            <p class="card-text text-muted small m-0 line-clamp-2">Test interactivo
+                                                alojado en GitHub Pages.</p>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center mt-3">
+                                            <span class="text-muted small">Ir a Aplicación</span>
+                                            <i class="bi bi-box-arrow-up-right fs-4 text-primary"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </article>
+
+                        <!-- Card for Login Google OAuth -->
+                        <article class="col-12 col-md-6 col-xl-4 d-flex">
+                            <a href="https://github.com/PAprojectsUPO/Login" target="_blank"
+                                class="text-decoration-none w-100 h-100 d-flex flex-column">
+                                <div
+                                    class="card border-0 rounded-4 overflow-hidden bg-card text-body shadow-sm story-card h-100 d-flex flex-column w-100">
+                                    <div class="card-img-top bg-image-cover w-100 position-relative aspect-video"
+                                        style="background-color: #2a2a2a; background-image: url('docs/LoginOAuth.png'); background-size: cover; background-position: center;">
+                                        <div
+                                            class="position-absolute bottom-0 start-0 m-3 bg-dark bg-opacity-75 rounded px-2 py-1">
+                                            <span class="text-primary fw-bold text-uppercase tracking-widest"
+                                                style="font-size: 0.65rem;">Backend / Seguridad</span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="card-body p-3 p-xl-4 d-flex flex-column justify-content-between flex-grow-1">
+                                        <div>
+                                            <h3 class="card-title fs-5 fw-bold m-0 mb-1">Login Google OAuth</h3>
+                                            <p class="card-text text-muted small m-0 line-clamp-2">Implementación de
+                                                autenticación segura utilizando Google OAuth.</p>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center mt-3">
+                                            <span class="text-muted small">Ver Repositorio</span>
+                                            <i class="bi bi-github fs-4 text-primary"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </article>
+
+                        <!-- Card for MVP Catálogo Estático -->
+                        <article class="col-12 col-md-6 col-xl-4 d-flex">
+                            <a href="https://github.com/JonyDevProjects/Catalogo-Varios" target="_blank"
+                                class="text-decoration-none w-100 h-100 d-flex flex-column">
+                                <div
+                                    class="card border-0 rounded-4 overflow-hidden bg-card text-body shadow-sm story-card h-100 d-flex flex-column w-100">
+                                    <div class="card-img-top bg-image-cover w-100 position-relative aspect-video"
+                                        style="background-color: #3b3b3b; background-image: url('docs/Catalogo.png'); background-size: cover; background-position: center;">
+                                        <div
+                                            class="position-absolute bottom-0 start-0 m-3 bg-dark bg-opacity-75 rounded px-2 py-1">
+                                            <span class="text-primary fw-bold text-uppercase tracking-widest"
+                                                style="font-size: 0.65rem;">Frontend</span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="card-body p-3 p-xl-4 d-flex flex-column justify-content-between flex-grow-1">
+                                        <div>
+                                            <h3 class="card-title fs-5 fw-bold m-0 mb-1">MVP Catálogo Estático</h3>
+                                            <p class="card-text text-muted small m-0 line-clamp-2">Producto mínimo
+                                                viable para la visualización estática de un catálogo de productos.</p>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-center mt-3">
+                                            <span class="text-muted small">Ver Repositorio</span>
+                                            <i class="bi bi-github fs-4 text-primary"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </article>
+                    </div>
+
+                </section>
+
+
+                <!-- Formación y Experiencia -->
+                <section id="experience" class="px-4 px-xl-5 mt-5 mb-5 pb-xl-5">
+                    <div
+                        class="row g-5 align-items-center bg-card rounded-4 border border-card p-4 p-xl-5 mx-0 shadow-sm">
+                        <div class="col-12 mb-0">
+                            <div
+                                class="d-flex align-items-baseline justify-content-between border-bottom border-secondary border-opacity-25 pb-4">
+                                <h2 class="text-body fs-4 fs-xl-2 fw-bold m-0 d-md-none">Formación</h2>
+                                <h2 class="text-body fs-3 fs-xl-2 fw-bold m-0 d-none d-md-block">Formación y Experiencia
+                                    <span class="text-primary">.</span>
+                                </h2>
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-5 mt-4 mt-xl-0">
+                            <div class="d-flex flex-column gap-4">
+                                <div>
+                                    <h3 class="fs-2 fw-bold mb-2">Jonathan Quishpe</h3>
+                                    <h4 class="fs-5 text-primary fw-medium mb-3">Referente Tecnológico & Técnico TI</h4>
+                                    <ul class="text-muted fs-6 mb-0 px-3 lh-lg" style="list-style-type: square;">
+                                        <li><strong>Referente Tecnológico</strong> | Universidad Pablo de Olavide (Oct
+                                            2022 – Actualidad)</li>
+                                        <li><strong>Técnico de TI</strong> | Drimay Consultores (Mar 2022 – Jun 2022)
+                                        </li>
+                                        <li><strong>Comercial Superior</strong> | EM Marketing (Dic 2016 – Mar 2020)
+                                        </li>
+                                        <li><strong>Técnico Superior (FP)</strong> | IES Caura</li>
+                                    </ul>
+                                </div>
+                                <div class="d-flex flex-wrap gap-2 mt-4">
+                                    <span class="badge bg-primary px-3 py-2 fw-bold rounded-pill text-dark shadow-sm"
+                                        style="letter-spacing: 0.05em;">Gestión Comercial</span>
+                                    <span class="badge bg-primary px-3 py-2 fw-bold rounded-pill text-dark shadow-sm"
+                                        style="letter-spacing: 0.05em;">Soporte TI</span>
+                                    <span class="badge bg-primary px-3 py-2 fw-bold rounded-pill text-dark shadow-sm"
+                                        style="letter-spacing: 0.05em;">Arquitectura de Software</span>
+                                </div>
+                                <div class="mt-4">
+                                    <a href="https://www.linkedin.com/in/jonathan-quishpe-maldonado-73076b137/"
+                                        target="_blank"
+                                        class="btn btn-primary d-inline-flex align-items-center gap-2 fw-bold px-4 py-2 text-dark rounded-3 shadow hover-scale transition-transform">
+                                        <i class="bi bi-linkedin fs-5"></i> Perfil en LinkedIn
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-xl-7">
+                            <a href="https://www.youtube.com/watch?v=GugWMmKK-94" target="_blank"
+                                class="d-block w-100 rounded-4 overflow-hidden border border-secondary border-opacity-25 shadow-sm bg-dark position-relative text-decoration-none"
+                                style="padding-bottom: 56.25%; height: 0; background-image: url('https://img.youtube.com/vi/GugWMmKK-94/hqdefault.jpg'); background-size: cover; background-position: center;">
+                                <div class="position-absolute top-0 start-0 w-100 h-100 d-flex flex-column align-items-center justify-content-center hover-scale transition-transform"
+                                    style="background-color: rgba(0,0,0,0.3);">
+                                    <div class="bg-primary rounded-circle d-flex align-items-center justify-content-center shadow-lg"
+                                        style="width: 70px; height: 70px;">
+                                        <i class="bi bi-play-fill text-dark ms-1" style="font-size: 2.5rem;"></i>
+                                    </div>
+                                </div>
+                                <div class="position-absolute bottom-0 start-0 w-100 p-3 pt-5"
+                                    style="background: linear-gradient(transparent, rgba(0,0,0,0.8));">
+                                    <span class="text-white fw-bold d-flex align-items-center gap-2 shadow-sm"><i
+                                            class="bi bi-youtube text-danger fs-5"></i> Ver Demo en YouTube <i
+                                            class="bi bi-box-arrow-up-right ms-auto text-white-50 small"></i></span>
+                                </div>
+                            </a>
+                            <p class="text-muted small text-center mt-3 mb-0"><i class="bi bi-info-circle me-1"></i>
+                                Demo de Proyecto Final de FP (Formación Profesional).</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Universal Contact Form Section -->
+                <section id="contact"
+                    class="p-4 p-xl-5 mx-0 mx-xl-5 mt-5 mb-5 pb-5 mb-xl-4 bg-card rounded-4 border border-card d-flex flex-column gap-4"
+                    style="margin-bottom: 6rem !important;">
+                    <div class="row g-5">
+                        <div class="col-12 col-xl-5 d-flex flex-column gap-4">
+                            <h2 class="fs-1 fw-black m-0"><span class="text-primary fst-italic">Jonathan
+                                    Quishpe</span><br>Arquitectura & Negocio.</h2>
+                            <p class="text-muted fs-5 m-0" style="max-width: 500px;">
+                                ¿Tienes un proyecto en mente, necesitas infraestructura escalable o buscas optimizar
+                                procesos tecnológicos y comerciales? Envíame un mensaje y te contactaré lo antes
+                                posible.
+                            </p>
+                            <div class="d-flex flex-column gap-3 mt-md-4">
+                                <h3 class="fs-5 fw-bold text-body m-0">Mis Vías de Contacto</h3>
+                                <a href="mailto:contact@example.com"
+                                    class="text-muted text-decoration-none hover-primary transition-colors d-flex align-items-center gap-3">
+                                    <div class="bg-background border border-card rounded-circle d-flex align-items-center justify-content-center"
+                                        style="width: 40px; height: 40px;"><i
+                                            class="bi bi-envelope-fill text-primary"></i></div> jjquimal@alu.upo.es
+                                </a>
+                                <div class="text-muted d-flex align-items-center gap-3">
+                                    <div class="bg-background border border-card rounded-circle d-flex align-items-center justify-content-center"
+                                        style="width: 40px; height: 40px;"><i
+                                            class="bi bi-geo-alt-fill text-primary"></i></div> Sevilla, España
+                                </div>
+                                <div class="text-muted d-flex align-items-center gap-3">
+                                    <div class="bg-background border border-card rounded-circle d-flex align-items-center justify-content-center"
+                                        style="width: 40px; height: 40px;"><i class="bi bi-linkedin text-primary"></i>
+                                    </div> /jonathan-quishpe
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact Form -->
+                        <div class="col-12 col-xl-7">
+                            <form class="bg-background p-4 p-xl-5 rounded-4 shadow-sm border border-card"
+                                onsubmit="event.preventDefault(); this.reset(); alert('¡Gracias! He recibido tu mensaje y me pondré en contacto muy pronto.');">
+                                <h3 class="fs-4 fw-bold mb-4">Envíame un mensaje</h3>
+                                <div class="row g-3">
+                                    <div class="col-12 col-md-6">
+                                        <label for="name" class="form-label text-muted small fw-bold">Nombre
+                                            completo</label>
+                                        <input type="text" class="form-control bg-transparent border-card text-body"
+                                            id="name" required placeholder="Ej. Jane Doe">
+                                    </div>
+                                    <div class="col-12 col-md-6">
+                                        <label for="email" class="form-label text-muted small fw-bold">Correo
+                                            Electrónico</label>
+                                        <input type="email" class="form-control bg-transparent border-card text-body"
+                                            id="email" required placeholder="ejemplo@correo.com">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="subject" class="form-label text-muted small fw-bold">Asunto</label>
+                                        <input type="text" class="form-control bg-transparent border-card text-body"
+                                            id="subject" required placeholder="¿En qué te puedo ayudar?">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label text-muted small fw-bold">Mensaje</label>
+                                        <textarea class="form-control bg-transparent border-card text-body" id="message"
+                                            rows="4" required
+                                            placeholder="Describe los detalles de tu consulta..."></textarea>
+                                    </div>
+                                    <div class="col-12 mt-4 text-end">
+                                        <button type="submit"
+                                            class="btn btn-primary text-dark fw-bold px-5 py-2 rounded-3 w-100 w-md-auto shadow hover-scale transition-transform">
+                                            Enviar Mensaje <i class="bi bi-send-fill ms-2"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                    <hr class="border-secondary border-opacity-25 my-md-2 w-100">
+
+                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-center w-100 gap-3">
+                        <p class="text-muted small m-0 text-center text-md-start">&copy; 2024 Jonathan Quishpe. Todos
+                            los derechos reservados.</p>
+                        <div class="d-flex gap-4">
+                            <a href="https://www.linkedin.com/in/jonathan-quishpe-maldonado-73076b137/" target="_blank"
+                                class="text-muted text-decoration-none fs-5 hover-primary transition-colors"><i
+                                    class="bi bi-linkedin"></i></a>
+                            <a href="https://github.com/JonyDevProjects" target="_blank"
+                                class="text-muted text-decoration-none fs-5 hover-primary transition-colors"><i
+                                    class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Navs Movil (< 768px)-->
+            <nav class="d-md-none fixed-bottom bg-nav backdrop-blur border-top border-nav py-2 pb-3 shadow-lg z-3">
+                <div class="d-flex justify-content-between align-items-center mx-auto px-4" style="max-width: 400px;">
+                    <a class="text-primary text-decoration-none d-flex flex-column align-items-center gap-1 nav-item"
+                        href="#hero">
+                        <i class="bi bi-house-door-fill fs-4"></i>
+                        <span class="fw-bold text-uppercase tracking-tighter" style="font-size: 10px;">Inicio</span>
+                    </a>
+                    <a class="text-muted text-decoration-none d-flex flex-column align-items-center gap-1 nav-item"
+                        href="#projects">
+                        <i class="bi bi-grid-fill fs-4"></i>
+                        <span class="fw-bold text-uppercase tracking-tighter" style="font-size: 10px;">Proyectos</span>
+                    </a>
+                    <a class="text-muted text-decoration-none d-flex flex-column align-items-center gap-1 nav-item"
+                        href="#experience">
+                        <i class="bi bi-person-fill fs-4"></i>
+                        <span class="fw-bold text-uppercase tracking-tighter" style="font-size: 10px;">Perfil</span>
+                    </a>
+                    <a class="text-muted text-decoration-none d-flex flex-column align-items-center gap-1 nav-item"
+                        href="#contact">
+                        <i class="bi bi-envelope-fill fs-4"></i>
+                        <span class="fw-bold text-uppercase tracking-tighter" style="font-size: 10px;">Contacto</span>
+                    </a>
+                </div>
+            </nav>
+
+        </main>
+    </div>
+</body>
+
+</html>
