@@ -1,44 +1,234 @@
 :root {
-    /* Common variables */
+    /* Core brand & typography */
     --primary-color: #d4a373;
-    --font-display: 'Inter', sans-serif;
+    --primary-hover: #c29567;
+    --primary-active: #b0875c;
+    --font-display: 'Inter', system-ui, -apple-system, sans-serif;
 
-    /* Light theme variables */
-    --bg-color: #f8f7f6;
-    --text-color: #0f172a;
-    --card-bg: #f1f5f9;
-    --card-border: #e2e8f0;
-    --header-bg: rgba(248, 247, 246, 0.8);
-    --nav-bg: rgba(248, 247, 246, 0.95);
-    --nav-border: rgba(212, 163, 115, 0.1);
-    --text-muted: #64748b;
+    /* Raw light tokens */
+    --bg-light: #f8f7f6;
+    --text-light: #0f172a;
+    --card-bg-light: #f1f5f9;
+    --card-border-light: #cbd5e1;
+    --input-border-light: #64748b;
+    --header-bg-light: rgba(248, 247, 246, 0.85);
+    --nav-bg-light: rgba(248, 247, 246, 0.95);
+    --nav-border-light: rgba(138, 86, 36, 0.16);
+    --text-muted-light: #475569;
+    --primary-text-light: #8a5624;
+    --error-text-light: #b91c1c;
+    --error-bg-light: rgba(185, 28, 28, 0.08);
+    --success-text-light: #15803d;
+    --success-bg-light: rgba(21, 128, 61, 0.08);
+    --scrollbar-track-light: #e2e8f0;
+    --scrollbar-thumb-light: #64748b;
+
+    /* Raw dark tokens */
+    --bg-dark: #121212;
+    --text-dark: #f8fafc;
+    --card-bg-dark: #1e1e1e;
+    --card-border-dark: rgba(212, 163, 115, 0.18);
+    --input-border-dark: rgba(212, 163, 115, 0.38);
+    --header-bg-dark: rgba(18, 18, 18, 0.85);
+    --nav-bg-dark: rgba(30, 30, 30, 0.95);
+    --nav-border-dark: rgba(212, 163, 115, 0.14);
+    --text-muted-dark: #94a3b8;
+    --primary-text-dark: #d4a373;
+    --error-text-dark: #fca5a5;
+    --error-bg-dark: rgba(248, 113, 113, 0.12);
+    --success-text-dark: #86efac;
+    --success-bg-dark: rgba(74, 222, 128, 0.12);
+    --scrollbar-track-dark: #1e1e1e;
+    --scrollbar-thumb-dark: #78716c;
+
+    /* Fallback defaults (light) */
+    --bg-color: var(--bg-light);
+    --text-color: var(--text-light);
+    --card-bg: var(--card-bg-light);
+    --card-border: var(--card-border-light);
+    --input-border: var(--input-border-light);
+    --header-bg: var(--header-bg-light);
+    --nav-bg: var(--nav-bg-light);
+    --nav-border: var(--nav-border-light);
+    --text-muted: var(--text-muted-light);
+    --primary-text: var(--primary-text-light);
+    --error-text: var(--error-text-light);
+    --error-bg: var(--error-bg-light);
+    --success-text: var(--success-text-light);
+    --success-bg: var(--success-bg-light);
+    --scrollbar-track: var(--scrollbar-track-light);
+    --scrollbar-thumb: var(--scrollbar-thumb-light);
     --shadow-glow: rgba(212, 163, 115, 0.3);
+
+    /* Follow system preference by default; meta[name="color-scheme"] reflects overrides */
+    color-scheme: light dark;
+    accent-color: var(--primary-text);
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) {
+    color-scheme: dark;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+    color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-bs-theme="light"]) {
+        --bg-color: var(--bg-dark);
+        --text-color: var(--text-dark);
+        --card-bg: var(--card-bg-dark);
+        --card-border: var(--card-border-dark);
+        --input-border: var(--input-border-dark);
+        --header-bg: var(--header-bg-dark);
+        --nav-bg: var(--nav-bg-dark);
+        --nav-border: var(--nav-border-dark);
+        --text-muted: var(--text-muted-dark);
+        --primary-text: var(--primary-text-dark);
+        --error-text: var(--error-text-dark);
+        --error-bg: var(--error-bg-dark);
+        --success-text: var(--success-text-dark);
+        --success-bg: var(--success-bg-dark);
+        --scrollbar-track: var(--scrollbar-track-dark);
+        --scrollbar-thumb: var(--scrollbar-thumb-dark);
+    }
 }
 
 [data-bs-theme="dark"] {
-    /* Dark theme variables */
-    --bg-color: #121212;
-    --text-color: #f8fafc;
-    --card-bg: #1e1e1e;
-    --card-border: rgba(212, 163, 115, 0.1);
-    --header-bg: rgba(18, 18, 18, 0.8);
-    --nav-bg: rgba(30, 30, 30, 0.95);
-    --nav-border: rgba(212, 163, 115, 0.1);
-    --text-muted: #94a3b8;
-    --shadow-glow: rgba(212, 163, 115, 0.3);
+    --bg-color: var(--bg-dark);
+    --text-color: var(--text-dark);
+    --card-bg: var(--card-bg-dark);
+    --card-border: var(--card-border-dark);
+    --input-border: var(--input-border-dark);
+    --header-bg: var(--header-bg-dark);
+    --nav-bg: var(--nav-bg-dark);
+    --nav-border: var(--nav-border-dark);
+    --text-muted: var(--text-muted-dark);
+    --primary-text: var(--primary-text-dark);
+    --error-text: var(--error-text-dark);
+    --error-bg: var(--error-bg-dark);
+    --success-text: var(--success-text-dark);
+    --success-bg: var(--success-bg-dark);
+    --scrollbar-track: var(--scrollbar-track-dark);
+    --scrollbar-thumb: var(--scrollbar-thumb-dark);
+}
+
+@supports (color: light-dark(white, black)) {
+    :root {
+        --bg-color: light-dark(var(--bg-light), var(--bg-dark));
+        --text-color: light-dark(var(--text-light), var(--text-dark));
+        --card-bg: light-dark(var(--card-bg-light), var(--card-bg-dark));
+        --card-border: light-dark(var(--card-border-light), var(--card-border-dark));
+        --input-border: light-dark(var(--input-border-light), var(--input-border-dark));
+        --header-bg: light-dark(var(--header-bg-light), var(--header-bg-dark));
+        --nav-bg: light-dark(var(--nav-bg-light), var(--nav-bg-dark));
+        --nav-border: light-dark(var(--nav-border-light), var(--nav-border-dark));
+        --text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+        --primary-text: light-dark(var(--primary-text-light), var(--primary-text-dark));
+        --error-text: light-dark(var(--error-text-light), var(--error-text-dark));
+        --error-bg: light-dark(var(--error-bg-light), var(--error-bg-dark));
+        --success-text: light-dark(var(--success-text-light), var(--success-text-dark));
+        --success-bg: light-dark(var(--success-bg-light), var(--success-bg-dark));
+        --scrollbar-track: light-dark(var(--scrollbar-track-light), var(--scrollbar-track-dark));
+        --scrollbar-thumb: light-dark(var(--scrollbar-thumb-light), var(--scrollbar-thumb-dark));
+    }
 }
 
 body {
     font-family: var(--font-display);
     background-color: var(--bg-color) !important;
     color: var(--text-color) !important;
-    transition: background-color 0.3s ease, color 0.3s ease;
-    min-height: max(884px, 100dvh);
+    transition: background-color 0.25s ease, color 0.25s ease;
+    min-height: 100dvh;
 }
 
-/* Custom utility classes mimicking Tailwind */
+/* Focus visibility */
+:where(a:any-link, button, input, textarea, [tabindex]):focus-visible {
+    outline: 3px solid var(--primary-text);
+    outline-offset: 2px;
+}
+
+/* Visually hidden utility + skip link */
+.visually-hidden:where(:not(:focus-within, :active)) {
+    position: absolute !important;
+    clip-path: inset(50%) !important;
+    overflow: hidden !important;
+    width: 1px !important;
+    height: 1px !important;
+    margin: -1px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    white-space: nowrap !important;
+}
+
+.skip-link:focus {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1100;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    background-color: var(--primary-color);
+    color: #121212;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* Theme toggle dual-state markup (CSS-driven so AT never hears inactive option) */
+.theme-toggle-btn {
+    min-width: 44px;
+    min-height: 44px;
+}
+
+.theme-toggle-btn .theme-option-light {
+    display: none;
+}
+
+.theme-toggle-btn .theme-option-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:has(> head > meta[name="color-scheme"][content="light dark"]) .theme-toggle-btn .theme-option-light {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    :root:has(> head > meta[name="color-scheme"][content="light dark"]) .theme-toggle-btn .theme-option-dark {
+        display: none;
+    }
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle-btn .theme-option-light {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-toggle-btn .theme-option-dark {
+    display: none;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-toggle-btn .theme-option-light {
+    display: none;
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) .theme-toggle-btn .theme-option-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Typography & theme utilities */
 .font-display {
     font-family: var(--font-display);
+}
+
+.fw-black {
+    font-weight: 800 !important;
 }
 
 .bg-background {
@@ -46,8 +236,8 @@ body {
 }
 
 .text-body {
-    color: var(--text-color);
-    transition: color 0.3s ease;
+    color: var(--text-color) !important;
+    transition: color 0.25s ease;
 }
 
 .bg-header {
@@ -64,20 +254,24 @@ body {
 
 .bg-card {
     background-color: var(--card-bg) !important;
-    transition: background-color 0.3s ease;
+    transition: background-color 0.25s ease;
 }
 
 .border-card {
     border-color: var(--card-border) !important;
-    transition: border-color 0.3s ease;
+    transition: border-color 0.25s ease;
 }
 
 .text-primary {
-    color: var(--primary-color) !important;
+    color: var(--primary-text) !important;
 }
 
 .bg-primary {
     background-color: var(--primary-color) !important;
+}
+
+.border-primary {
+    border-color: var(--primary-color) !important;
 }
 
 .text-muted {
@@ -97,18 +291,16 @@ body {
     box-shadow: 0 0 40px var(--shadow-glow);
 }
 
-.bg-image-cover {
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
 .aspect-square {
     aspect-ratio: 1 / 1;
 }
 
 .aspect-video {
     aspect-ratio: 16 / 9;
+}
+
+.aspect-portrait {
+    aspect-ratio: 4 / 5;
 }
 
 .tracking-wider {
@@ -120,7 +312,7 @@ body {
 }
 
 .tracking-tighter {
-    letter-spacing: -0.05em;
+    letter-spacing: -0.04em;
 }
 
 .line-clamp-2 {
@@ -132,45 +324,77 @@ body {
 }
 
 .transition-transform {
-    transition: transform 0.15s ease-in-out;
+    transition: transform 0.2s ease-in-out;
 }
 
-.btn-primary:active {
-    transform: scale(0.95);
+.transition-colors {
+    transition: color 0.2s ease-in-out, border-color 0.2s ease-in-out;
 }
 
-/* Hide scrollbar for stats row */
-.no-scrollbar::-webkit-scrollbar {
-    display: none;
+.hover-scale:hover {
+    transform: translateY(-2px) scale(1.01);
 }
 
-.no-scrollbar {
-    -ms-overflow-style: none;
-    scrollbar-width: none;
+.hover-primary:hover {
+    color: var(--primary-text) !important;
 }
 
-/* Bootstrap overrides */
+.profile-frame {
+    border-color: rgba(212, 163, 115, 0.35) !important;
+}
+
+.hero-avatar-mobile {
+    width: 144px;
+    height: 144px;
+}
+
+.hero-portrait-card {
+    max-width: 380px;
+}
+
+.hero-portrait-card img {
+    transition: transform 0.6s ease;
+}
+
+.hero-portrait-card:hover img {
+    transform: scale(1.03);
+}
+
+.project-badge {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    background-color: rgba(18, 18, 18, 0.85);
+    color: #f4c794;
+}
+
+/* Bootstrap button overrides */
 .btn-primary {
     --bs-btn-bg: var(--primary-color);
     --bs-btn-border-color: var(--primary-color);
-    --bs-btn-hover-bg: #c29567;
-    --bs-btn-hover-border-color: #c29567;
-    --bs-btn-active-bg: #b0875c;
-    --bs-btn-active-border-color: #b0875c;
+    --bs-btn-hover-bg: var(--primary-hover);
+    --bs-btn-hover-border-color: var(--primary-hover);
+    --bs-btn-active-bg: var(--primary-active);
+    --bs-btn-active-border-color: var(--primary-active);
     color: #121212 !important;
 }
 
+.btn-primary:active {
+    transform: scale(0.97);
+}
+
 .story-card {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .story-card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 1rem 3rem rgba(0, 0, 0, .175) !important;
+    box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.22) !important;
 }
 
-/* Nav icon hover effects */
+/* Navigation items */
 .nav-item {
+    min-width: 44px;
+    min-height: 44px;
     transition: color 0.2s ease, transform 0.2s ease;
 }
 
@@ -179,32 +403,79 @@ body {
     transform: translateY(-2px);
 }
 
-/* --- PORTFOLIO RESPONSIVE --- */
-
-/* Scrollbar espesifico para desktop/tablet */
-.custom-scrollbar::-webkit-scrollbar {
-    width: 6px;
+/* Form controls, :user-invalid validation & status feedback */
+.contact-form .form-control {
+    font: inherit;
+    font-size: max(1rem, 1em);
+    min-height: 48px;
+    border-color: var(--input-border) !important;
+    color: var(--text-color);
+    background-color: transparent;
 }
 
-.custom-scrollbar::-webkit-scrollbar-track {
-    background: transparent;
+.contact-form .form-control::placeholder {
+    color: var(--text-muted);
+    opacity: 0.85;
 }
 
-.custom-scrollbar::-webkit-scrollbar-thumb {
-    background-color: rgba(255, 255, 255, 0.1);
-    border-radius: 10px;
+.contact-form .form-control:is(:user-invalid, .user-invalid-fallback) {
+    border-color: var(--error-text) !important;
+    background-color: var(--error-bg) !important;
 }
 
-html[data-bs-theme="light"] .custom-scrollbar::-webkit-scrollbar-thumb {
-    background-color: rgba(0, 0, 0, 0.1);
+.contact-form .form-control:is(:user-valid, .user-valid-fallback) {
+    border-color: var(--success-text) !important;
 }
 
-/* Extra utility classes */
-.aspect-portrait {
-    aspect-ratio: 4 / 5;
+.error-msg {
+    display: none;
+    color: var(--error-text);
+    font-size: 0.875rem;
+    margin-top: 0.35rem;
+    align-items: center;
+    gap: 0.35rem;
 }
 
-/* Sidebars dimensions */
+.contact-form .form-control:is(:user-invalid, .user-invalid-fallback) + .error-msg {
+    display: flex;
+}
+
+.form-status {
+    padding: 0.875rem 1rem;
+    border-radius: 0.75rem;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    border: 1px solid transparent;
+}
+
+.form-status[hidden] {
+    display: none !important;
+}
+
+.form-status--success {
+    color: var(--success-text);
+    background-color: var(--success-bg);
+    border-color: var(--success-text);
+}
+
+.form-status--error {
+    color: var(--error-text);
+    background-color: var(--error-bg);
+    border-color: var(--error-text);
+}
+
+/* Honeypot field kept out of layout & tab order */
+.hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Sidebars & responsive scroll container */
 .sidebar-tablet {
     width: 256px;
     min-width: 256px;
@@ -213,4 +484,62 @@ html[data-bs-theme="light"] .custom-scrollbar::-webkit-scrollbar-thumb {
 .sidebar-desktop {
     width: 80px;
     min-width: 80px;
+}
+
+.main-scroll {
+    scroll-behavior: smooth;
+}
+
+@media (min-width: 768px) {
+    .app-shell {
+        height: 100dvh;
+        overflow: hidden;
+    }
+
+    .main-scroll {
+        height: 100dvh;
+        overflow-y: auto;
+        scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+        scrollbar-width: thin;
+    }
+
+    @supports not (scrollbar-color: auto) {
+        .main-scroll {
+            scrollbar-width: auto;
+        }
+
+        .main-scroll::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .main-scroll::-webkit-scrollbar-track {
+            background: var(--scrollbar-track);
+        }
+
+        .main-scroll::-webkit-scrollbar-thumb {
+            background-color: var(--scrollbar-thumb);
+            border-radius: 10px;
+        }
+    }
+
+    .w-md-auto {
+        width: auto !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .main-scroll {
+        padding-bottom: 5rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }

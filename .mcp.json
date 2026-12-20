@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "nexo-palace": {
+      "transport": "stdio",
+      "enabled": true,
+      "command": "npx",
+      "args": [
+        "-y",
+        "@ijonydev/nexo-palace@latest",
+        "serve"
+      ]
+    }
+  }
+}
